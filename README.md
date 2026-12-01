@@ -2,6 +2,10 @@
 
 A responsive login interface built with HTML5 and CSS3, designed to adapt to different screen sizes.
 
+## Preview
+
+![Responsive Login Interface Preview](preview.png)
+
 ## About
 
 This project features a modern login screen with a clean layout, form fields, icons, and a background image. Its layout adapts to different screen sizes, providing a suitable experience on mobile devices, tablets, and desktops.
