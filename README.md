@@ -27,7 +27,7 @@ This project features a modern login screen with a clean layout, form fields, ic
 
 Access the live project:
 
-[Responsive Login Interface]([https://gladston-dev-01.github.io/responsive-login-interface/](https://gladstonpierry.github.io/responsive-login-interface/))
+[Responsive Login Interface](https://gladstonpierry.github.io/responsive-login-interface/)
 
 ## Purpose
 
