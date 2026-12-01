@@ -35,4 +35,4 @@ This project was developed to practice front-end development, focusing on respon
 
 ## Author
 
-[Gladston](https://github.com/Gladston-dev-01)
+[Gladston](https://github.com/gladstonpierry)
